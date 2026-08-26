@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I’m currently working on AI-powered web applications and full-stack development projects and learning cybersecurity<br><br>👯 I’m looking to collaborate on innovative hackathon projects and open-source web apps<br><br>🤝 I’m looking for help with scaling AI integrations and advanced backend systems<br><br>🌱 I’m currently learning  React , Next.js, AI integrations, and system design<br><br>💬 Ask me about JavaScript,  networking projects, html, css, python and hackathon development<br><br>⚡ Fun fact: I enjoy building futuristic tech concepts and turning them into real projects
+🔭 I’m currently working on AI-powered web applications and Data Analytics projects and learning cybersecurity<br><br>👯 I’m looking to collaborate on innovative hackathon projects and open-source web apps<br><br>🤝 I’m looking for help with scaling AI integrations and advanced backend systems<br><br>🌱 I’m currently learning  React , Next.js, AI integrations, and system design<br><br>💬 Ask me about JavaScript,  networking projects, html, css, python and hackathon development<br><br>⚡ Fun fact: I enjoy building futuristic tech concepts and turning them into real projects
 
 
 ## 🌐 Socials:
